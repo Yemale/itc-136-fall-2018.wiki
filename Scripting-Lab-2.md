@@ -2,8 +2,8 @@ Scripting Lab 2
 
 by Nebi of the Ice Cream!!!! yummy yummy in my tummy
 
-Files needed to downloaded from GITHUB LOCATION: https://github.com/Aaron-SCC/FALL2018_ITC-136 : 
-    - finder.sh 
+Files needed to downloaded from GITHUB LOCATION: https://github.com/Aaron-SCC/FALL2018_ITC-136 :\n 
+    - finder.sh \n 
     - finder_install.sh
 
 Copy these two (2) files to your local Linux working directory.
